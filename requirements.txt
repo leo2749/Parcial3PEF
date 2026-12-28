@@ -20,7 +20,7 @@ pydantic==2.14.2
     # via fastapi
 pydantic-core==2.50.2
     # via pydantic
-starlette==1.10.0
+starlette==1.11.2
     # via fastapi
 typing-extensions==4.16.0
     # via
